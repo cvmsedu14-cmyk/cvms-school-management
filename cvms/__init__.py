@@ -1,0 +1,1 @@
+"""CVMS school management application."""

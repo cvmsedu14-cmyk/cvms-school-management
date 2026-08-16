@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: cvms-school-management
+    runtime: docker
+    healthCheckPath: /
+    envVars:
+      - key: CVMS_DATABASE
+        value: /var/data/cvms.sqlite3
+      - key: CVMS_SECRET
+        generateValue: true
+    disk:
+      name: cvms-data
+      mountPath: /var/data
+      sizeGB: 1
